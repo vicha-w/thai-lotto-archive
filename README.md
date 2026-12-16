@@ -59,3 +59,4 @@ Some lottery drawing dates are postponed due to several reasons, most commonly b
 * Lottery drawing on 1 April 2020 was held on 16 May. Due to concerns regarding COVID-19 outbreak, GLO postponed lottery drawing on 1 April to 16 May, and no lottery tickets for 16 April, 1 May, and 16 May lottery drawings are sold.
 * Lottery drawing on 16 February 2022 was held on 17 February, since 16 February 2022 was Makha Bucha day as Thai official holiday.
 * Lottery drawing on 30 December 2024 was postponed by GLO to 2 January 2025.
+* Lottery drawing on 16 December 2026 is postponed by GLO to 17 December 2026 due to the Royal Cremation Ceremony of Queen Mother Sirikit which took place on that day.
